@@ -2,8 +2,8 @@ import { defineConfig } from "tinacms";
 
 export default defineConfig({
   branch: "main",
-  clientId: "SEU_CLIENT_ID",
-  token: "SEU_TOKEN",
+  clientId: "NEXT_PUBLIC_TINA_CLIENT_ID",
+  token: "TINA_TOKEN",
   build: {
     outputFolder: "admin",
     publicFolder: "public",
