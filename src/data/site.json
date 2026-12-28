@@ -102,12 +102,30 @@
     "logo": "/images/daize-logo.png",
     "logoAlt": "Daize Lellys",
     "menu": [
-      { "label": "HOME", "rota": "/" },
-      { "label": "QUEM SOU", "rota": "/sobre-mim" },
-      { "label": "WALK THE TALK", "rota": "/walk-the-talk" },
-      { "label": "PORTUGUÊS PARA ESTRANGEIROS", "rota": "/portugues-estrangeiros" },
-      { "label": "PLANOS", "rota": "/valores" },
-      { "label": "CONTATO", "rota": "/contato" }
+      {
+        "label": "HOME",
+        "rota": "/"
+      },
+      {
+        "label": "QUEM SOU",
+        "rota": "/sobre-mim"
+      },
+      {
+        "label": "WALK THE TALK",
+        "rota": "/walk-the-talk"
+      },
+      {
+        "label": "PORTUGUÊS PARA ESTRANGEIROS",
+        "rota": "/portugues-estrangeiros"
+      },
+      {
+        "label": "PLANOS",
+        "rota": "/valores"
+      },
+      {
+        "label": "CONTATO",
+        "rota": "/contato"
+      }
     ],
     "cta": {
       "texto": "Agendar Aula",
@@ -144,7 +162,6 @@
     "ctaTexto": "Schedule a trial lesson",
     "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+aprender+portugu%C3%AAs%21"
   },
-
   "sobreMim": {
     "tituloPrefixo": "Sou",
     "nomeDestaque": "Daize Lellys",
@@ -197,7 +214,7 @@
     "titulo": "Inglês para a vida real, não só para livros.",
     "subtituloPrefixo": "Sobre o Método WALK",
     "subtituloDestaque": "the",
-    "subtituloSufixo": "TALK",
+    "subtituloSufixo": "TALK!",
     "cursos": [
       {
         "id": 1,
@@ -236,7 +253,7 @@
         "text": "Aulas personalizadas de adaptação linguística e cultural no Brasil."
       }
     ],
-    "ctaTexto": "Comece sua jornada agora",
+    "ctaTexto": "Comece sua jornada agora!",
     "ctaLinkWhatsapp": "https://api.whatsapp.com/send?phone=5583999220306&text=Quero+come%C3%A7ar+minha+jornada%21"
   },
   "youtube": {
@@ -483,11 +500,31 @@
       }
     ],
     "diferenciais": [
-      { "icone": "calendar", "titulo": "LIVE CLASSES", "subtitulo": "1x per week" },
-      { "icone": "comments", "titulo": "FOCUS ON\nCONVERSATION", "subtitulo": "" },
-      { "icone": "running", "titulo": "PRACTICE FROM\nTHE START", "subtitulo": "" },
-      { "icone": "heart", "titulo": "FOR REAL LIFE\nUSE", "subtitulo": "" },
-      { "icone": "file", "titulo": "MATERIALS\n& REMINDERS", "subtitulo": "" }
+      {
+        "icone": "calendar",
+        "titulo": "LIVE CLASSES",
+        "subtitulo": "1x per week"
+      },
+      {
+        "icone": "comments",
+        "titulo": "FOCUS ON\nCONVERSATION",
+        "subtitulo": ""
+      },
+      {
+        "icone": "running",
+        "titulo": "PRACTICE FROM\nTHE START",
+        "subtitulo": ""
+      },
+      {
+        "icone": "heart",
+        "titulo": "FOR REAL LIFE\nUSE",
+        "subtitulo": ""
+      },
+      {
+        "icone": "file",
+        "titulo": "MATERIALS\n& REMINDERS",
+        "subtitulo": ""
+      }
     ],
     "ctaFrase": "See you in class!",
     "ctaBotaoTexto": "I Want to Start / Quero Começar",
